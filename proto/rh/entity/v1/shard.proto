@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package rh.entity.v1;
+
+
+message Shard {
+  int32 shard_id = 1;
+  string name = 2;
+  string ws_addr = 3;
+  string client_app = 4;
+  int32 player_count = 5;
+}

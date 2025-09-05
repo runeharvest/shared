@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package rh.login.v1;
+
+
+import "rh/entity/v1/user.proto";
+
+service FrontendService {
+  rpc TokenVerify(TokenVerifyRequest) returns (TokenVerifyResponse); // SV in nel
+}
+
+message TokenVerifyRequest {
+  string token = 1;
+}
+
+message TokenVerifyResponse {
+    string error = 1;
+}

@@ -1,0 +1,35 @@
+syntax = "proto3";
+
+package rh.entity.v1;
+
+enum UserState {
+  OFFLINE = 0;
+  ONLINE = 1;
+  WAITING = 2;
+  AUTHORIZED = 3;
+}
+
+message User {
+  int32 user_id = 1;
+  string username = 2;
+  string display_name = 3;
+  string password = 4;
+  int32 shard_id = 5;
+  string privilege = 6;
+  string extended_privilege = 7;
+  string group_name = 8;
+  string first_name = 9;
+  string last_name = 10;
+  string birthday = 11;
+  string country = 12;
+  string email = 13;
+  string address = 14;
+  string city = 15;
+  string postal_code = 16;
+  string us_state = 17;
+  string chat = 18;
+  string cached_coupons = 19;
+  string profile_access = 20;
+  UserState state = 21;
+  bool gender = 22; // false = male, true = female
+}
